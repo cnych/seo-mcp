@@ -4,6 +4,8 @@
 
 [English](./README.md)
 
+> 🎨 **正在寻找免配 Key 的生产级多模态 Remote MCP？** 欢迎体验同一作者维护的 [**APIPod Remote MCP**](https://www.apipod.ai/agent?utm_source=github&utm_medium=readme&utm_campaign=seo-mcp)（[`geniuspath/apipod-agent-plugins`](https://github.com/geniuspath/apipod-agent-plugins)）——基于 OAuth 2.1 一键接入 Claude、Claude Code、Cursor、ChatGPT 与 Codex，直接生成高清图片、4K 视频与多语种音频，首次授权免费赠送 **$0.20 体验金**。
+
 ## 概述
 
 该服务提供了从 Ahrefs 获取 SEO 数据的 API。它处理整个过程，包括验证码解决、认证和数据检索。结果会被缓存以提高性能并减少 API 成本。

@@ -4,6 +4,8 @@ A MCP (Model Control Protocol) SEO tool service based on Ahrefs data. Includes f
 
 [中文](./README_CN.md)
 
+> 🎨 **Looking for a production Remote OAuth 2.1 Multimodal MCP?** Check out [**APIPod Remote MCP**](https://www.apipod.ai/agent?utm_source=github&utm_medium=readme&utm_campaign=seo-mcp) ([`geniuspath/apipod-agent-plugins`](https://github.com/geniuspath/apipod-agent-plugins)) — generate images, 4K video, and audio directly inside Claude, Claude Code, Cursor, ChatGPT, and Codex with one account, zero provider API keys, and a **$0.20 free starter credit**.
+
 ## Overview
 
 This service provides an API to retrieve SEO data from Ahrefs. It handles the entire process, including solving the CAPTCHA, authentication, and data retrieval. The results are cached to improve performance and reduce API costs.
